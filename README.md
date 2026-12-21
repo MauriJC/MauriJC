@@ -1,141 +1,39 @@
+# Hi, I'm Mauricio Chaile
 
-# I'm **Mauricio Chaile**
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.freepnglogos.com/uploads/welcome-png/classic-red-welcome-banner-transparent-png-stickpng-26.png">
-  <source media="(prefers-color-scheme: light)" srcset="https://www.freepnglogos.com/uploads/welcome-png/classic-red-welcome-banner-transparent-png-stickpng-26.png">
-  <img alt="Welcome logo" src="https://www.freepnglogos.com/uploads/welcome-png/classic-red-welcome-banner-transparent-png-stickpng-26.png">
-</picture>
-
-## 👋 Hello there 
-Software Engineer from Argentina 🇦🇷
-
-I enjoy designing scalable backend systems, building high-quality software, and creating maintainable architectures. My work primarily focuses on the TypeScript ecosystem, where I develop modern web and mobile applications while continuously improving software quality and engineering practices.
-
-I'm currently expanding my expertise in Software Architecture, Distributed Systems, and AI Engineering, with the long-term goal of building intelligent, scalable software systems.
+Full-Stack Software Engineer from Argentina 🇦🇷 (Information Systems Engineering, UTN).  
+I build web, API, and mobile products across the TypeScript ecosystem — focused on clean, maintainable code, solid testing, and practical user-facing improvements.
 
 ---
 
-## 🚀 Current Focus
+## Currently Working On
 
-- Backend Engineering
-- Software Architecture
-- AI Engineering
-- System Design
-- TypeScript Ecosystem
+- **Reingenio (APTO):** Building and maintaining full-stack features across Next.js, NestJS, and React Native (MySQL, TypeORM), writing unit/integration/e2e tests with Jest, optimizing client loading (BFF), and shipping applied LLM features validated with Zod.
+- **[Norientis](https://norientis.com):** Custom software, websites, and workflow automation for local businesses.
+- **[PCN Website](https://github.com/MauriJC/pcn-website):** Contributing features and Jest tests to a community platform for developers.
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
-### Languages
-
-- TypeScript
-- JavaScript
-- SQL
-- Java
-- Python
-
-### Backend
-
-- NestJS
-- Node.js
-- Express.js
-- REST APIs
-
-### Frontend
-
-- React
-- Next.js
-- React Native
-- Expo
-
-### Databases
-
-- MySQL
-- PostgreSQL
-- Prisma
-- TypeORM
-
-### Tools
-
-- Docker
-- Git
-- Linux
+- **Frontend & Mobile:** TypeScript, JavaScript, React, Next.js, React Native, Expo, Shadcn-UI
+- **Backend:** Node.js, NestJS, Express, Fastify, REST APIs, Zod
+- **Databases & ORMs:** PostgreSQL, MySQL, Prisma, TypeORM, Sequelize
+- **Testing:** Jest, Vitest, Cypress, Playwright
+- **Tools:** Git, Cursor
 
 ---
 
-## 📚 Currently Learning
+## Selected Projects
 
-- AI Engineering
-- LLM Applications
-- Distributed Systems
-- Software Architecture
-- Testing with Jest
-- Docker
-
-More specific:
-- Agentic Systems
-- LLM Applications
-- RAG
-- MCP
-- AI Engineering
-- Distributed Systems
-
+- **[YouTube Remote Control](https://github.com/MauriJC/remote-control)** — LAN remote control for YouTube on a legacy netbook: phone PWA + TypeScript/Fastify WebSocket server driving Chromium, tested with Vitest.
+- **[Portfolio](https://github.com/MauriJC/new-portfolio)** — Personal site built with Next.js and TypeScript ([mauriciochaile.vercel.app](https://mauriciochaile.vercel.app)).
+- **[PCN Website](https://github.com/MauriJC/pcn-website)** — Community platform for programmers built with Next.js, Prisma, and PostgreSQL.
+- **[Claims & Installations CRM](https://github.com/MauriJC/frontend-reclamos-telefonica)** — Web and mobile management system for a local ISP ([backend](https://github.com/MauriJC/backend-reclamos-telefonica)).
 
 ---
 
-## ❤️ Interests
+## Contact
 
-- Software Architecture
-- Backend Engineering
-- AI Engineering
-- API Design
-- Distributed Systems
-- Software Design
-- Developer Experience
-
----
-
-
-## 🔭 I’m Currently Working On
-- Collaborating with [PCN website](https://github.com/MauriJC/pcn-website), a community-driven project for programmers.
-
----
-
-## 🧪 Projects I'm Proud Of
-- 🧠 [Galenos](https://github.com/MauriJC/galenos): Pulmonary disease identification using AI.
-- 🌐 [PCN Website](https://github.com/MauriJC/pcn-website): Social network for programmers.
-- 💼 [Claims CRM](https://github.com/MauriJC/frontend-reclamos-telefonica): A CRM for clients and installations for a local ISP.
-
----
-
-## 📫 Contact Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white)](https://linkedin.com/in/mauriciojavierchaile)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white)](mailto:xaviermauricio33@gmail.com)
-
----
-
-## 💡 Engineering Philosophy
-
-I believe good software is built by combining solid engineering principles, scalable architecture, and continuous learning.
-
-I'm passionate about improving existing systems, reducing technical debt, designing maintainable APIs, and building software that remains easy to evolve over time.
-
-
-
-<!--
-**MauriJC/MauriJC** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
- ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?logo=vercel&logoColor=white)](https://mauriciochaile.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/mauriciojavierchaile)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:xaviermauricio33@gmail.com)
