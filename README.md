@@ -1,4 +1,4 @@
-# Hi, I'm Mauricio Chaile
+![Mauricio Chaile — Full-Stack Software Engineer](assets/banner.png)
 
 Full-Stack Software Engineer from Argentina 🇦🇷 (Information Systems Engineering, UTN).  
 I build web, API, and mobile products across the TypeScript ecosystem — focused on clean, maintainable code, solid testing, and practical user-facing improvements.
